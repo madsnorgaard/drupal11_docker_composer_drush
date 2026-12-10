@@ -25,7 +25,7 @@ For development purposes copy the example env file, fill in your values, then st
 
 Drupal 11 will be available via [localhost:9998](http://localhost:9998/)
 
-phpMyAdmin will for development purposes be available via [localhost:9999](http://localhost:9999/)
+phpMyAdmin will for development purposes be available via [localhost:9999](http://localhost:9999/) (bound to localhost only; log in with the database credentials from `.env`)
 
 #### Basic site configuration
 Rename your project or set your frontpage url:
